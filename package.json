@@ -1,0 +1,16 @@
+{
+  "name": "garage-crud-api",
+  "version": "1.0.0",
+  "description": "API CRUD pour la gestion des véhicules d'un garage",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "test": "echo \"No tests specified\" && exit 1"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mysql2": "^3.16.3"
+  }
+}

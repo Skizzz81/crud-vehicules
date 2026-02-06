@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion Véhicules - Garage</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h1>🚗 Gestion des Véhicules</h1>
+    
+    <button class="btn-add" onclick="showAddForm()">Ajouter un véhicule</button>
+    
+    <!-- Formulaire d'ajout/modification -->
+    <div id="vehiculeForm" style="display: none;">
+        <h3 id="formTitle">Ajouter un véhicule</h3>
+        <form id="vehiculeFormElement">
+            <input type="hidden" id="vehiculeId">
+            <div class="form-group">
+                <label>Plaque:</label><br>
+                <input type="text" id="plaque" required placeholder="AB-123-CD">
+            </div>
+            <div class="form-group">
+                <label>Marque:</label><br>
+                <input type="text" id="marque" required placeholder="Peugeot">
+            </div>
+            <div class="form-group">
+                <label>Modèle:</label><br>
+                <input type="text" id="modele" required placeholder="308">
+            </div>
+            <div class="form-group">
+                <label>Année:</label><br>
+                <input type="number" id="annee" placeholder="2023">
+            </div>
+            <div class="form-group">
+                <label>ID Client:</label><br>
+                <input type="number" id="client_id" placeholder="1">
+            </div>
+            <button type="submit">Enregistrer</button>
+            <button type="button" onclick="hideForm()">Annuler</button>
+        </form>
+    </div>
+
+    <!-- Liste des véhicules -->
+    <table id="vehiculesTable">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Plaque</th>
+                <th>Marque</th>
+                <th>Modèle</th>
+                <th>Année</th>
+                <th>Client ID</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="vehiculesTableBody">
+            <tr><td colspan="7">Chargement...</td></tr>
+        </tbody>
+    </table>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
